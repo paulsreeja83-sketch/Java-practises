@@ -1,2 +1,2 @@
-# leetcode-problems
-Practising leetcode problems
+# java-practises
+Practising java problems
